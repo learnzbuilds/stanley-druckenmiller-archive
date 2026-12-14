@@ -8,11 +8,12 @@ Druckenmiller tells most of his own stories in talks; trade details come from th
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**14 episodes** across 1 sections.
+**20 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories (14)](#stories)
+- [Small moments: neighbors, family, coworkers, chance meetings (6)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories
 
@@ -32,3 +33,14 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 2015-01-18 | Lost Tree goes viral | Publication history | A PDF of his Lost Tree talk spread on finance Twitter in 2015, and readers retyped it into searchable text. | [Gist](https://gist.github.com/bluechoochoo/a034da52c64ac6fcb637) |
 | 2022 | A young partner's call on AI | Reported account | Druckenmiller credited a young partner for spotting AI early, leading to his Nvidia position. | [Acquirer's Multiple](https://acquirersmultiple.com/category/stanley-druckenmiller/) |
 | 2023-03 | SVB undid the balance sheet in five days | Druckenmiller's firsthand account | He called the Fed's response to Silicon Valley Bank unnerving because it reversed months of balance-sheet reduction in days. | [Yahoo summary](https://malaysia.news.yahoo.com/druckenmiller-interview-10-key-takeaways-132801766.html) |
+
+## Small moments: neighbors, family, coworkers, chance meetings
+
+| Date | Episode | Verification status | Summary | Source |
+| --- | --- | --- | --- | --- |
+| 1992 | Golf the weekend before the pound | Friend's account · InvestmentNews | Pittsburgh surgeon and early Duquesne investor Roger Entress recalled golfing with Druckenmiller at National Golf Links the weekend before Black Wednesday, and how proud he was that Soros had never made $1 billion on one bet. | [InvestmentNews](https://www.investmentnews.com/alternatives/stanley-druckenmiller-closing-up-shop/30897) |
+| 1993 | Up dilapidated stairs to meet Geoff Canada | Druckenmiller's firsthand account | Through Robin Hood, Druckenmiller climbed the stairs of the Rheedlen Center to a little room and met Geoffrey Canada; he later called it like discovering Bill Gates in a garage. Some profiles call Canada a Bowdoin friend, which doesn't match his own telling. | [2009 Feig chat transcript](https://aryadeniz.substack.com/p/stan-druckenmiller-and-jeff-feig) · [CNBC 2019](https://www.cnbc.com/2019/06/07/cnbc-exclusive-cnbc-excepts-billionaire-hedge-fund-manager-stanley-druckenmiller-on-cnbcs-squawk-box-today.html) · [Explained.today (Bowdoin claim)](https://everything.explained.today/Stanley_Druckenmiller/) |
+| 2008 | Canada won't come between him and the Steelers | Friend's account · Tribune-Review | Canada joked that with Druckenmiller it's family first, and he'd never come between him and a Steelers game. Canada said Druckenmiller showed up about once a week to work with kids. | [Tribune-Review](https://archive.triblive.com/news/low-key-billionaire-eyes-steelers/) |
+| 2008 | Almost buying the Steelers | Reference entry | The Rooney brothers approached him about buying into his beloved Steelers in 2008; he pulled out at the last minute. | [Explained.today](https://everything.explained.today/Stanley_Druckenmiller/) · [Octa Finance](https://www.octafinance.com/stanley-druckenmiller/) |
+| 2010 | Competitive at horseshoes and bocce | Reporting | Profiles described his drive to win extending to horseshoes, bocce and golf, which he'd played since childhood. | [InvestmentNews](https://www.investmentnews.com/alternatives/stanley-druckenmiller-closing-up-shop/30897) |
+| childhood | Trains from Richmond to see his mother | Druckenmiller's firsthand account · interview | His parents divorced when he was six and split the children; he remembered riding the train from Richmond, Virginia to Philadelphia to visit his mother. | [How Leaders Lead transcript](https://howleaderslead.com/leaders/41/Stanley-Druckenmiller/) |
