@@ -3,7 +3,7 @@
  "author": "Stanley F. Druckenmiller",
  "generated": "December 13, 2026",
  "total_documents": 13,
- "total_stories": 25,
+ "total_stories": 29,
  "by_folder": {
   "01-speeches": 2,
   "02-interviews-and-podcasts": 6,
@@ -375,6 +375,46 @@
    "summary": "He picked Bowdoin because it was a good school that didn't require the SAT and his scores were mediocre.",
    "sources": [
     "https://capexcat.substack.com/p/stan-druckenmiller-the-invoice"
+   ]
+  },
+  {
+   "date": "1990s",
+   "episode": "'Screw you, you'll be back within a year'",
+   "status": "Bessent's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Scott Bessent recalled dinner with Druckenmiller and his wife; after hearing Bessent out, Druckenmiller told him he'd be back within a year.",
+   "sources": [
+    "https://news.futunn.com/en/post/56701768/weekend-reading-an-in-depth-conversation-before-besant-took-office"
+   ]
+  },
+  {
+   "date": "1992",
+   "episode": "On the 32nd floor, not a corner office",
+   "status": "Druckenmiller's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "He described sitting in the Soros office on the 32nd floor, not a corner office and nothing fancy, while Bessent in London fed him the UK housing story.",
+   "sources": [
+    "https://www.moomoo.com/community/feed/stanley-druckenmiller-interview-macroeconomic-insights-from-an-investment-legend-moomoo-113446702678022"
+   ]
+  },
+  {
+   "date": "1989",
+   "episode": "The Berlin Wall saved his job",
+   "status": "Druckenmiller's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "He said the fall of the Berlin Wall probably saved his job at Soros, since he might otherwise have been fired.",
+   "sources": [
+    "https://www.moomoo.com/community/feed/stanley-druckenmiller-interview-macroeconomic-insights-from-an-investment-legend-moomoo-113446702678022"
+   ]
+  },
+  {
+   "date": "2026",
+   "episode": "Using Claude and ChatGPT like a speechwriter",
+   "status": "WSJ via Benzinga",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Druckenmiller said his family office uses Claude, ChatGPT, Gemini and Perplexity for tasks like writing, comparing it to a speechwriter or calculator.",
+   "sources": [
+    "https://www.tradingview.com/news/benzinga:7c084ca31094b:0-stanley-druckenmiller-used-ai-to-fire-back-at-scott-bessent-anthony-pompliano-says-clash-could-be-a-masterful-game-of-chess-not-checkers/"
    ]
   }
  ]
