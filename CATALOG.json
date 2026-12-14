@@ -1,0 +1,265 @@
+{
+ "name": "Stanley Druckenmiller Archive",
+ "author": "Stanley F. Druckenmiller",
+ "generated": "December 13, 2026",
+ "total_documents": 13,
+ "total_stories": 14,
+ "by_folder": {
+  "01-speeches": 2,
+  "02-interviews-and-podcasts": 6,
+  "03-record": 5
+ },
+ "documents": [
+  {
+   "title": "Duquesne Capital founded",
+   "date": "1981-01-01",
+   "category": "record",
+   "source": "MoneyWeek",
+   "url": "https://moneyweek.com/441992/the-worlds-greatest-investors-stanley-druckenmiller",
+   "path": "03-record/1981-01-01-duquesne-capital-founded.md"
+  },
+  {
+   "title": "Hired by Soros to run Quantum",
+   "date": "1988-01-01",
+   "category": "record",
+   "source": "MoneyWeek",
+   "url": "https://moneyweek.com/441992/the-worlds-greatest-investors-stanley-druckenmiller",
+   "path": "03-record/1988-01-01-hired-by-soros-to-run-quantum.md"
+  },
+  {
+   "title": "Black Wednesday",
+   "date": "1992-09-16",
+   "category": "record",
+   "source": "Taipei Times (Guardian)",
+   "url": "https://www.taipeitimes.com/News/editorials/archives/2010/08/23/2003481107",
+   "path": "03-record/1992-09-16-black-wednesday.md"
+  },
+  {
+   "title": "Leaves Soros after tech losses",
+   "date": "2000-01-01",
+   "category": "record",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stanley_Druckenmiller",
+   "path": "03-record/2000-01-01-leaves-soros-after-tech-losses.md"
+  },
+  {
+   "title": "Conversation with Jeff Feig",
+   "date": "2009-01-01",
+   "category": "interview",
+   "source": "A Letter a Day #300",
+   "url": "https://aletteraday.substack.com/p/letter-300-stan-druckenmiller-and",
+   "path": "02-interviews-and-podcasts/2009-01-01-conversation-with-jeff-feig.md"
+  },
+  {
+   "title": "Closes Duquesne",
+   "date": "2010-08-18",
+   "category": "record",
+   "source": "MoneyWeek",
+   "url": "https://moneyweek.com/30875/profile-of-hedge-fund-manager-stanley-druckenmiller-50232",
+   "path": "03-record/2010-08-18-closes-duquesne.md"
+  },
+  {
+   "title": "Lost Tree Club lecture (North Palm Beach)",
+   "date": "2015-01-18",
+   "category": "speech",
+   "source": "Arya Deniz transcript",
+   "url": "https://aryadeniz.substack.com/p/stanley-druckenmillers-lost-tree",
+   "path": "01-speeches/2015-01-18-lost-tree-club-lecture-north-palm-beach.md"
+  },
+  {
+   "title": "Sohn Conference 2022",
+   "date": "2022-05-01",
+   "category": "speech",
+   "source": "Long River write-up",
+   "url": "https://www.longriverinv.com/thought/druckenmiller-at-sohn-2022",
+   "path": "01-speeches/2022-05-01-sohn-conference-2022.md"
+  },
+  {
+   "title": "Stripe Sessions with John Collison",
+   "date": "2022-06-01",
+   "category": "interview",
+   "source": "A Letter a Day #40",
+   "url": "https://aletteraday.substack.com/p/letter-40-john-collison-and-stan",
+   "path": "02-interviews-and-podcasts/2022-06-01-stripe-sessions-with-john-collison.md"
+  },
+  {
+   "title": "Interview transcript, April 2023",
+   "date": "2023-04-26",
+   "category": "interview",
+   "source": "Tidal Wave substack (via CoBF forum)",
+   "url": "https://thecobf.com/forum/topic/16239-stanley-druckenmiller-interview-2018/page/5",
+   "path": "02-interviews-and-podcasts/2023-04-26-interview-transcript-april-2023.md"
+  },
+  {
+   "title": "In Good Company with Nicolai Tangen (Norges Bank)",
+   "date": "2024-06-01",
+   "category": "interview",
+   "source": "NBIM podcast",
+   "url": "https://www.nbim.no/en/news-and-insights/podcast/2024/stan-druckenmiller-inside-the-mind-of-a-legendary-investor/",
+   "path": "02-interviews-and-podcasts/2024-06-01-in-good-company-with-nicolai-tangen-norges-bank.md"
+  },
+  {
+   "title": "MOI Global Latticework profile with favorite interviews (1994 Soros and Druckenmiller, 2013 Charlie Rose)",
+   "date": "2025-03-01",
+   "category": "profile",
+   "source": "MOI Global",
+   "url": "https://moiglobal.com/latticework-stanley-druckenmiller-202503",
+   "path": "02-interviews-and-podcasts/2025-03-01-moi-global-latticework-profile-with-favorite-interviews-1994-soros-and-druckenmi.md"
+  },
+  {
+   "title": "Morgan Stanley interview with Iliana Bouzali",
+   "date": "2025-10-01",
+   "category": "interview",
+   "source": "A Letter a Day #320",
+   "url": "https://aletteraday.substack.com/p/letter-320-stan-druckenmiller-and",
+   "path": "02-interviews-and-podcasts/2025-10-01-morgan-stanley-interview-with-iliana-bouzali.md"
+  }
+ ],
+ "stories": [
+  {
+   "date": "1977",
+   "episode": "From bank trainee to head of research in a year",
+   "status": "Reporting",
+   "group": "Stories",
+   "summary": "Druckenmiller started at Pittsburgh National Bank in 1977 and ran its equity research a year later.",
+   "sources": [
+    "https://moneyweek.com/441992/the-worlds-greatest-investors-stanley-druckenmiller"
+   ]
+  },
+  {
+   "date": "1981",
+   "episode": "A $10,000-a-month offer that started Duquesne",
+   "status": "Reporting",
+   "group": "Stories",
+   "summary": "A brokerage chief offered him $10,000 a month just to talk ideas; that offer pushed him to start his own firm.",
+   "sources": [
+    "https://www.bankier.pl/wiadomosc/Czlowiek-ktory-naprawde-zlamal-Bank-Anglii-2324399.html"
+   ]
+  },
+  {
+   "date": "1980s",
+   "episode": "Analysis is 10% of the job",
+   "status": "Druckenmiller's firsthand account",
+   "group": "Stories",
+   "summary": "He said a mentor taught him that knowing what moves stocks is 90% of the function, though most people spend their time on analysis.",
+   "sources": [
+    "https://aletteraday.substack.com/p/letter-300-stan-druckenmiller-and"
+   ]
+  },
+  {
+   "date": "1992-09",
+   "episode": "'Go for the jugular'",
+   "status": "Colleague's account · reporting",
+   "group": "Stories",
+   "summary": "When Druckenmiller described building the sterling short, Soros asked why he was nibbling if the story was that good and told him to go for the jugular.",
+   "sources": [
+    "https://jimmysjournal.substack.com/p/go-big-or-go-home-lessons-from-soros",
+    "https://www.bankier.pl/wiadomosc/Czlowiek-ktory-naprawde-zlamal-Bank-Anglii-2324399.html"
+   ]
+  },
+  {
+   "date": "1992-09",
+   "episode": "Bessent: the pound was Stan's idea",
+   "status": "Colleague's account",
+   "group": "Stories",
+   "summary": "Scott Bessent said shorting sterling was Druckenmiller's idea and Soros's contribution was pushing him to make it gigantic.",
+   "sources": [
+    "https://www.taipeitimes.com/News/editorials/archives/2010/08/23/2003481107"
+   ]
+  },
+  {
+   "date": "1992-09",
+   "episode": "Long marks, long British stocks",
+   "status": "Reporting",
+   "group": "Stories",
+   "summary": "Beyond selling the pound for marks, he bought British stocks, betting lower rates would follow the devaluation.",
+   "sources": [
+    "https://www.businessinsider.in/finance/the-fabulous-life-of-stanley-druckenmiller-the-hedge-funder-who-says-old-people-are-robbing-young-people-blind/slidelist/21292399.cms"
+   ]
+  },
+  {
+   "date": "1992-09-16",
+   "episode": "Rates to 15% in a day",
+   "status": "Reporting",
+   "group": "Stories",
+   "summary": "Britain raised rates from 10% toward 15% on Black Wednesday trying to hold the peg, and still left the ERM that night.",
+   "sources": [
+    "https://www.taipeitimes.com/News/editorials/archives/2010/08/23/2003481107",
+    "https://www.npr.org/transcripts/1216966368"
+   ]
+  },
+  {
+   "date": "1999",
+   "episode": "Short tech, then long tech",
+   "status": "Druckenmiller's firsthand account · Lost Tree",
+   "group": "Stories",
+   "summary": "He shorted internet stocks too early and lost about $600 million, then hired young tech analysts and rode the bubble.",
+   "sources": [
+    "https://aryadeniz.substack.com/p/stanley-druckenmillers-lost-tree",
+    "https://ghginvest.substack.com/p/7-timeless-investing-lessons-of-stanley"
+   ]
+  },
+  {
+   "date": "2000-03",
+   "episode": "Buying back $6 billion at the top",
+   "status": "Druckenmiller's firsthand account",
+   "group": "Stories",
+   "summary": "After selling, he says an irrational compulsion led him to buy back tech near the peak, losing about $3 billion in weeks.",
+   "sources": [
+    "https://aryadeniz.substack.com/p/stanley-druckenmillers-lost-tree",
+    "https://dailyspeculations.com/wordpress/?p=10192"
+   ]
+  },
+  {
+   "date": "2000",
+   "episode": "An emotional mess, then a break",
+   "status": "Druckenmiller's firsthand account",
+   "group": "Stories",
+   "summary": "He described being an emotional mess after 1999–2000 and said stepping away gave him the clarity to act again.",
+   "sources": [
+    "https://www.longriverinv.com/thought/druckenmiller-at-sohn-2022"
+   ]
+  },
+  {
+   "date": "2010-08",
+   "episode": "Closing a $12 billion fund",
+   "status": "Reporting",
+   "group": "Stories",
+   "summary": "Frustrated he could not keep delivering high returns, he closed Duquesne while it was down about 5% for the year.",
+   "sources": [
+    "https://www.businessinsider.in/finance/the-fabulous-life-of-stanley-druckenmiller-the-hedge-funder-who-says-old-people-are-robbing-young-people-blind/slidelist/21292399.cms",
+    "https://www.wikipedia.org/wiki/Stanley Druckenmiller"
+   ]
+  },
+  {
+   "date": "2015-01-18",
+   "episode": "Lost Tree goes viral",
+   "status": "Publication history",
+   "group": "Stories",
+   "summary": "A PDF of his Lost Tree talk spread on finance Twitter in 2015, and readers retyped it into searchable text.",
+   "sources": [
+    "https://gist.github.com/bluechoochoo/a034da52c64ac6fcb637"
+   ]
+  },
+  {
+   "date": "2022",
+   "episode": "A young partner's call on AI",
+   "status": "Reported account",
+   "group": "Stories",
+   "summary": "Druckenmiller credited a young partner for spotting AI early, leading to his Nvidia position.",
+   "sources": [
+    "https://acquirersmultiple.com/category/stanley-druckenmiller/"
+   ]
+  },
+  {
+   "date": "2023-03",
+   "episode": "SVB undid the balance sheet in five days",
+   "status": "Druckenmiller's firsthand account",
+   "group": "Stories",
+   "summary": "He called the Fed's response to Silicon Valley Bank unnerving because it reversed months of balance-sheet reduction in days.",
+   "sources": [
+    "https://malaysia.news.yahoo.com/druckenmiller-interview-10-key-takeaways-132801766.html"
+   ]
+  }
+ ]
+}
