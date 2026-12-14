@@ -3,7 +3,7 @@
  "author": "Stanley F. Druckenmiller",
  "generated": "December 13, 2026",
  "total_documents": 13,
- "total_stories": 29,
+ "total_stories": 31,
  "by_folder": {
   "01-speeches": 2,
   "02-interviews-and-podcasts": 6,
@@ -415,6 +415,27 @@
    "summary": "Druckenmiller said his family office uses Claude, ChatGPT, Gemini and Perplexity for tasks like writing, comparing it to a speechwriter or calculator.",
    "sources": [
     "https://www.tradingview.com/news/benzinga:7c084ca31094b:0-stanley-druckenmiller-used-ai-to-fire-back-at-scott-bessent-anthony-pompliano-says-clash-could-be-a-masterful-game-of-chess-not-checkers/"
+   ]
+  },
+  {
+   "date": "childhood",
+   "episode": "Dad and his sisters played games with him",
+   "status": "Druckenmiller's firsthand account · Morgan Stanley",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "His dad and sisters played games with him constantly; he was a sore loser and calls his drive a sickness he decided to channel.",
+   "sources": [
+    "https://www.morganstanley.com/insights/videos/hard-lessons/duquesne-stan-druckenmiller-iliana-bouzali",
+    "https://aletteraday.substack.com/p/letter-320-stan-druckenmiller-and"
+   ]
+  },
+  {
+   "date": "2026",
+   "episode": "'My mother-in-law says I'm an idiot savant'",
+   "status": "Druckenmiller's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "He said his edge is trigger pulling, not IQ; his mother-in-law calls him an idiot savant, and he wasn't in the top 10% of his class.",
+   "sources": [
+    "https://www.morganstanley.com/insights/videos/hard-lessons/duquesne-stan-druckenmiller-iliana-bouzali"
    ]
   }
  ]

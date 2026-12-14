@@ -2,7 +2,7 @@
 
 [Repository overview](README.md)
 
-13 indexed documents and 29 stories. Generated December 13, 2026.
+13 indexed documents and 31 stories. Generated December 13, 2026.
 
 ## Speeches and Lectures (2)
 
@@ -32,6 +32,6 @@
 | 2000-01-01 | [Leaves Soros after tech losses](03-record/2000-01-01-leaves-soros-after-tech-losses.md) | record | [Wikipedia](https://en.wikipedia.org/wiki/Stanley_Druckenmiller) |
 | 2010-08-18 | [Closes Duquesne](03-record/2010-08-18-closes-duquesne.md) | record | [MoneyWeek](https://moneyweek.com/30875/profile-of-hedge-fund-manager-stanley-druckenmiller-50232) |
 
-## Stories (29)
+## Stories (31)
 
 See [09-stories-and-personal-accounts/README.md](09-stories-and-personal-accounts/README.md).

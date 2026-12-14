@@ -8,12 +8,12 @@ Druckenmiller tells most of his own stories in talks; trade details come from th
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**29 episodes** across 2 sections.
+**31 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories (14)](#stories)
-- [Small moments: neighbors, family, coworkers, chance meetings (15)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (17)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories
 
@@ -52,4 +52,6 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 | 2008 | Almost buying the Steelers | Reference entry | The Rooney brothers approached him about buying into his beloved Steelers in 2008; he pulled out at the last minute. | [Explained.today](https://everything.explained.today/Stanley_Druckenmiller/) · [Octa Finance](https://www.octafinance.com/stanley-druckenmiller/) |
 | 2010 | Competitive at horseshoes and bocce | Reporting | Profiles described his drive to win extending to horseshoes, bocce and golf, which he'd played since childhood. | [InvestmentNews](https://www.investmentnews.com/alternatives/stanley-druckenmiller-closing-up-shop/30897) |
 | 2026 | Using Claude and ChatGPT like a speechwriter | WSJ via Benzinga | Druckenmiller said his family office uses Claude, ChatGPT, Gemini and Perplexity for tasks like writing, comparing it to a speechwriter or calculator. | [TradingView/Benzinga](https://www.tradingview.com/news/benzinga:7c084ca31094b:0-stanley-druckenmiller-used-ai-to-fire-back-at-scott-bessent-anthony-pompliano-says-clash-could-be-a-masterful-game-of-chess-not-checkers/) |
+| 2026 | 'My mother-in-law says I'm an idiot savant' | Druckenmiller's firsthand account | He said his edge is trigger pulling, not IQ; his mother-in-law calls him an idiot savant, and he wasn't in the top 10% of his class. | [Morgan Stanley transcript](https://www.morganstanley.com/insights/videos/hard-lessons/duquesne-stan-druckenmiller-iliana-bouzali) |
 | childhood | Trains from Richmond to see his mother | Druckenmiller's firsthand account · interview | His parents divorced when he was six and split the children; he remembered riding the train from Richmond, Virginia to Philadelphia to visit his mother. | [How Leaders Lead transcript](https://howleaderslead.com/leaders/41/Stanley-Druckenmiller/) |
+| childhood | Dad and his sisters played games with him | Druckenmiller's firsthand account · Morgan Stanley | His dad and sisters played games with him constantly; he was a sore loser and calls his drive a sickness he decided to channel. | [Morgan Stanley transcript](https://www.morganstanley.com/insights/videos/hard-lessons/duquesne-stan-druckenmiller-iliana-bouzali) · [A Letter a Day #320](https://aletteraday.substack.com/p/letter-320-stan-druckenmiller-and) |
