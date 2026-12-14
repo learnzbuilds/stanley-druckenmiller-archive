@@ -5,12 +5,12 @@ A structured Markdown index of Stanley Druckenmiller's public record: the rare s
 ## Browse the archive
 
 - [Catalog](CATALOG.md) for every indexed talk, letter, interview and book.
-- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 20 episodes with verification status and sources.
+- [Stories and personal accounts](09-stories-and-personal-accounts/README.md): 25 episodes with verification status and sources.
 
 ## Archive statistics
 
 - **Indexed documents:** 13 Markdown files with YAML frontmatter
-- **Stories:** 20 sourced episodes
+- **Stories:** 25 sourced episodes
 - **Time span:** 1981–2025
 - **Machine-readable index:** [`CATALOG.json`](CATALOG.json) and [`CATALOG.md`](CATALOG.md)
 
@@ -21,7 +21,7 @@ A structured Markdown index of Stanley Druckenmiller's public record: the rare s
 | [`01-speeches/`](01-speeches/) | Speeches and Lectures | 2 |
 | [`02-interviews-and-podcasts/`](02-interviews-and-podcasts/) | Interviews and Podcasts | 6 |
 | [`03-record/`](03-record/) | The Record: Duquesne, Dreyfus and Soros | 5 |
-| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 20 stories |
+| [`09-stories-and-personal-accounts/`](09-stories-and-personal-accounts/) | Stories and Personal Accounts | 25 stories |
 
 ## Metadata schema (YAML frontmatter)
 

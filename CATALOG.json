@@ -3,7 +3,7 @@
  "author": "Stanley F. Druckenmiller",
  "generated": "December 13, 2026",
  "total_documents": 13,
- "total_stories": 20,
+ "total_stories": 25,
  "by_folder": {
   "01-speeches": 2,
   "02-interviews-and-podcasts": 6,
@@ -322,6 +322,59 @@
    "summary": "Profiles described his drive to win extending to horseshoes, bocce and golf, which he'd played since childhood.",
    "sources": [
     "https://www.investmentnews.com/alternatives/stanley-druckenmiller-closing-up-shop/30897"
+   ]
+  },
+  {
+   "date": "1971",
+   "episode": "Couldn't compete in English",
+   "status": "Druckenmiller's firsthand account",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "He enrolled at Bowdoin as an English major, realized he couldn't compete with the other kids, and found in junior year he could in economics.",
+   "sources": [
+    "https://pittsburghquarterly.com/articles/what-do-i-know-stanley-druckenmiller/"
+   ]
+  },
+  {
+   "date": "1970s",
+   "episode": "The hot dog stand with Larry Lindsey",
+   "status": "Reference entry",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "At Bowdoin he ran a hot dog stand with Larry Lindsey, later a Bush economic adviser.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Stanley_Druckenmiller",
+    "http://www.pittsburgh-legends.com/stanley-freeman-druckenmiller/"
+   ]
+  },
+  {
+   "date": "1976",
+   "episode": "Quitting Michigan's PhD mid-semester",
+   "status": "Reporting citing Schwager",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "He left Michigan's economics PhD in his second semester, finding it too theoretical, an attempt to jam the world into an equation.",
+   "sources": [
+    "https://capexcat.substack.com/p/stan-druckenmiller-the-invoice",
+    "https://en.wikipedia.org/wiki/Stanley_Druckenmiller"
+   ]
+  },
+  {
+   "date": "1976",
+   "episode": "Mellon said no, PNB said yes",
+   "status": "Reporting",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "Moving to Pittsburgh with his new wife, he was turned down by Mellon and hired by Pittsburgh National Bank, where trust officer Speros 'Doc' Drelles became his mentor.",
+   "sources": [
+    "https://www.ababnews.com/depth/3cd9a922-8d8c-4517-be39-a8451d403fed",
+    "https://pittsburghquarterly.com/articles/what-do-i-know-stanley-druckenmiller/"
+   ]
+  },
+  {
+   "date": "1970s",
+   "episode": "Bowdoin because it skipped the SAT",
+   "status": "Reporting",
+   "group": "Small moments: neighbors, family, coworkers, chance meetings",
+   "summary": "He picked Bowdoin because it was a good school that didn't require the SAT and his scores were mediocre.",
+   "sources": [
+    "https://capexcat.substack.com/p/stan-druckenmiller-the-invoice"
    ]
   }
  ]

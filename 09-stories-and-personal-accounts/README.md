@@ -8,12 +8,12 @@ Druckenmiller tells most of his own stories in talks; trade details come from th
 
 Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telling, a reported account and a retelling carry different weight, and the status column says which one each row is.
 
-**20 episodes** across 2 sections.
+**25 episodes** across 2 sections.
 
 ## Sections
 
 - [Stories (14)](#stories)
-- [Small moments: neighbors, family, coworkers, chance meetings (6)](#small-moments-neighbors-family-coworkers-chance-meetings)
+- [Small moments: neighbors, family, coworkers, chance meetings (11)](#small-moments-neighbors-family-coworkers-chance-meetings)
 
 ## Stories
 
@@ -38,6 +38,11 @@ Sources reviewed December 13, 2026. Summaries are paraphrases. A firsthand telli
 
 | Date | Episode | Verification status | Summary | Source |
 | --- | --- | --- | --- | --- |
+| 1970s | The hot dog stand with Larry Lindsey | Reference entry | At Bowdoin he ran a hot dog stand with Larry Lindsey, later a Bush economic adviser. | [Wikipedia](https://en.wikipedia.org/wiki/Stanley_Druckenmiller) · [Pittsburgh Legends](http://www.pittsburgh-legends.com/stanley-freeman-druckenmiller/) |
+| 1970s | Bowdoin because it skipped the SAT | Reporting | He picked Bowdoin because it was a good school that didn't require the SAT and his scores were mediocre. | [Capex Cat](https://capexcat.substack.com/p/stan-druckenmiller-the-invoice) |
+| 1971 | Couldn't compete in English | Druckenmiller's firsthand account | He enrolled at Bowdoin as an English major, realized he couldn't compete with the other kids, and found in junior year he could in economics. | [Pittsburgh Quarterly](https://pittsburghquarterly.com/articles/what-do-i-know-stanley-druckenmiller/) |
+| 1976 | Quitting Michigan's PhD mid-semester | Reporting citing Schwager | He left Michigan's economics PhD in his second semester, finding it too theoretical, an attempt to jam the world into an equation. | [Capex Cat](https://capexcat.substack.com/p/stan-druckenmiller-the-invoice) · [Wikipedia](https://en.wikipedia.org/wiki/Stanley_Druckenmiller) |
+| 1976 | Mellon said no, PNB said yes | Reporting | Moving to Pittsburgh with his new wife, he was turned down by Mellon and hired by Pittsburgh National Bank, where trust officer Speros 'Doc' Drelles became his mentor. | [ABAB News](https://www.ababnews.com/depth/3cd9a922-8d8c-4517-be39-a8451d403fed) · [Pittsburgh Quarterly](https://pittsburghquarterly.com/articles/what-do-i-know-stanley-druckenmiller/) |
 | 1992 | Golf the weekend before the pound | Friend's account · InvestmentNews | Pittsburgh surgeon and early Duquesne investor Roger Entress recalled golfing with Druckenmiller at National Golf Links the weekend before Black Wednesday, and how proud he was that Soros had never made $1 billion on one bet. | [InvestmentNews](https://www.investmentnews.com/alternatives/stanley-druckenmiller-closing-up-shop/30897) |
 | 1993 | Up dilapidated stairs to meet Geoff Canada | Druckenmiller's firsthand account | Through Robin Hood, Druckenmiller climbed the stairs of the Rheedlen Center to a little room and met Geoffrey Canada; he later called it like discovering Bill Gates in a garage. Some profiles call Canada a Bowdoin friend, which doesn't match his own telling. | [2009 Feig chat transcript](https://aryadeniz.substack.com/p/stan-druckenmiller-and-jeff-feig) · [CNBC 2019](https://www.cnbc.com/2019/06/07/cnbc-exclusive-cnbc-excepts-billionaire-hedge-fund-manager-stanley-druckenmiller-on-cnbcs-squawk-box-today.html) · [Explained.today (Bowdoin claim)](https://everything.explained.today/Stanley_Druckenmiller/) |
 | 2008 | Canada won't come between him and the Steelers | Friend's account · Tribune-Review | Canada joked that with Druckenmiller it's family first, and he'd never come between him and a Steelers game. Canada said Druckenmiller showed up about once a week to work with kids. | [Tribune-Review](https://archive.triblive.com/news/low-key-billionaire-eyes-steelers/) |
